@@ -23,7 +23,8 @@ coverage
 *.njsproj
 *.sln
 *.sw?
-application-dev.properties
+
+.env
 
 *.tsbuildinfo
 
